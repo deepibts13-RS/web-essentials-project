@@ -1,0 +1,766 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>BlueHorizon Travel & Tourism</title>
+
+    <style>
+
+        body {
+            margin: 0;
+            font-family: Arial;
+            background-color: #F0F9FF;
+            color: #123047;
+        }
+
+        /* Navigation */
+
+        nav {
+            background-color: #075985;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 12px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #38BDF8;
+        }
+
+        /* Common Section */
+
+        section {
+            padding: 40px;
+            text-align: center;
+        }
+
+        h1, h2 {
+            color: #075985;
+        }
+
+        /* Home */
+
+        .home {
+            background-image: url("https://cdn.magzter.com/1346748855/1725694621/articles/tUJ62PnhQ1725885719813/MALDIVES-TOURISM-RENAISSANCE.jpg");
+            background-size: cover;
+            background-position: center;
+            padding: 120px 20px;
+            color: white;
+        }
+
+        .home h1 {
+            font-size: 40px;
+            color: white;
+        }
+
+        .home h2 {
+            color: white;
+        }
+
+        .home p {
+            color: white;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #0284C7;
+            color: white;
+            padding: 12px 20px;
+            text-decoration: none;
+            margin: 10px;
+            border-radius: 5px;
+        }
+
+        .btn:hover {
+            background-color: #075985;
+        }
+
+        /* Cards */
+
+        .container {
+            text-align: center;
+        }
+
+        .card {
+            display: inline-block;
+            background-color: white;
+            width: 220px;
+            padding: 15px;
+            margin: 10px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px gray;
+        }
+
+        .card:hover {
+            background-color: #E0F2FE;
+        }
+
+        .card img {
+            width: 100%;
+            height: 140px;
+            border-radius: 5px;
+        }
+
+        /* Packages */
+
+        .package {
+            display: inline-block;
+            background-color: white;
+            width: 220px;
+            padding: 20px;
+            margin: 10px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px gray;
+        }
+
+        /* Customer Reviews */
+
+        .review {
+            display: inline-block;
+            background-color: white;
+            width: 250px;
+            padding: 20px;
+            margin: 10px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px gray;
+        }
+
+        .review p {
+            line-height: 1.5;
+        }
+
+        .stars {
+            color: #EAB308;
+            font-size: 20px;
+        }
+
+        /* Booking Form */
+
+        form {
+            background-color: white;
+            width: 400px;
+            margin: auto;
+            padding: 25px;
+            border-radius: 8px;
+        }
+
+        input, select, textarea {
+            width: 95%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #BAE6FD;
+        }
+
+        button {
+            background-color: #0284C7;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #075985;
+        }
+
+        /* Footer */
+
+        footer {
+            background-color: #075985;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#experience">Experience</a>
+        <a href="#packages">Packages</a>
+        <a href="#booking">Book My Trip</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+
+    <!-- Home Section -->
+
+    <section class="home" id="home">
+
+        <h1>BlueHorizon Travel & Tourism</h1>
+
+        <h2>Explore the World, One Journey at a Time</h2>
+
+        <p>
+            Discover beautiful destinations, experience new cultures
+            and create unforgettable memories with us.
+        </p>
+
+        <a href="#destinations" class="btn">Explore Destinations</a>
+
+        <a href="#booking" class="btn">Book My Trip</a>
+
+    </section>
+
+
+    <!-- About Us Section -->
+
+    <section id="about">
+
+        <h2>About Us</h2>
+
+        <p>
+            Welcome to BlueHorizon Travel & Tourism!
+        </p>
+
+        <p>
+            We help travellers explore beautiful destinations
+            around the world through exciting travel experiences.
+        </p>
+
+        <p>
+            Our goal is to make every journey comfortable,
+            memorable and enjoyable.
+        </p>
+
+    </section>
+
+
+    <!-- Destinations Section -->
+
+    <section id="destinations">
+
+        <h2>Explore Our Destinations</h2>
+
+        <h3>Tamil Nadu</h3>
+
+        <div class="container">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470">
+                <h3>Ooty</h3>
+                <p>Beautiful hills and tea gardens.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1511497584788-876760111969">
+                <h3>Kodaikanal</h3>
+                <p>Peaceful lakes and green mountains.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+                <h3>Chennai</h3>
+                <p>Beaches and city attractions.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1473116763249-2faaef81ccda">
+                <h3>Pondicherry</h3>
+                <p>Beautiful beaches and French streets.</p>
+            </div>
+
+        </div>
+
+
+        <h3>India</h3>
+
+        <div class="container">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1564507592333-c60657eea523">
+                <h3>Agra</h3>
+                <p>Home of the beautiful Taj Mahal.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1599661046827-dacff0c0f09a">
+                <h3>Jaipur</h3>
+                <p>Palaces, forts and royal culture.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2">
+                <h3>Goa</h3>
+                <p>Enjoy beaches and water activities.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944">
+                <h3>Kerala</h3>
+                <p>Backwaters and beautiful greenery.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1561361513-2d000a50f0dc">
+                <h3>Varanasi</h3>
+                <p>Ancient city and spiritual experiences.</p>
+            </div>
+
+        </div>
+
+
+        <h3>Winter Destinations</h3>
+
+        <div class="container">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1517299321609-52687d1bc55a">
+                <h3>Gulmarg</h3>
+                <p>Snow-covered mountains and skiing.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba">
+                <h3>Manali</h3>
+                <p>Snowfall and mountain adventures.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1454496522488-7a8e488e8606">
+                <h3>Auli</h3>
+                <p>Beautiful Himalayan snow views.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b">
+                <h3>Swiss Alps</h3>
+                <p>Snowy mountains and scenic views.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1517299321609-52687d1bc55a">
+                <h3>Lapland</h3>
+                <p>Snow adventures and Northern Lights.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1480796927426-f609979314bd">
+                <h3>Hokkaido</h3>
+                <p>Winter festivals and snowy landscapes.</p>
+            </div>
+
+        </div>
+
+
+        <h3>My Choice</h3>
+
+        <div class="container">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34">
+                <h3>Paris</h3>
+                <p>Enjoy the Eiffel Tower and city life.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1515542622106-78bda8ba0e5b">
+                <h3>Rome</h3>
+                <p>Explore history and ancient architecture.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4">
+                <h3>Bali</h3>
+                <p>Beautiful beaches and tropical nature.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e">
+                <h3>Tokyo</h3>
+                <p>Modern city life and Japanese culture.</p>
+            </div>
+
+        </div>
+
+
+        <h3>Travel Abroad</h3>
+
+        <div class="container">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a">
+                <h3>France</h3>
+                <p>Art, culture and beautiful cities.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1529260830199-42c24126f198">
+                <h3>Italy</h3>
+                <p>Historic places and delicious food.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2">
+                <h3>Indonesia</h3>
+                <p>Islands and tropical adventures.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e">
+                <h3>Japan</h3>
+                <p>Traditions, technology and nature.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Customer Experiences Section -->
+
+    <section id="experience">
+
+        <h2>Customer Experiences</h2>
+
+        <p>Read what our customers say about their journeys with BlueHorizon.</p>
+
+        <div class="container">
+
+            <div class="review">
+
+                <h3>Priya S</h3>
+
+                <p class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+
+                <p>
+                    "My trip to Ooty was wonderful! The destination
+                    was beautiful and the entire journey was comfortable.
+                    I had a great experience with BlueHorizon."
+                </p>
+
+            </div>
+
+            <div class="review">
+
+                <h3>Arun Kumar</h3>
+
+                <p class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+
+                <p>
+                    "I really enjoyed my Goa vacation. The arrangements
+                    were good, and I had a memorable time with my family.
+                    I would love to travel with BlueHorizon again."
+                </p>
+
+            </div>
+
+            <div class="review">
+
+                <h3>Meena R</h3>
+
+                <p class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+
+                <p>
+                    "My dream trip to Paris was amazing! Everything
+                    was enjoyable, and I got to explore beautiful places.
+                    Thank you BlueHorizon for this lovely experience."
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Packages Section -->
+
+    <section id="packages">
+
+        <h2>Our Travel Packages</h2>
+
+        <p>Choose a destination and enjoy your journey!</p>
+
+        <div class="container">
+
+            <div class="package">
+                <h3>Ooty</h3>
+                <p>3 Days / 2 Nights</p>
+                <h3>₹8,999</h3>
+                <a href="#booking" class="btn">Book My Trip</a>
+            </div>
+
+            <div class="package">
+                <h3>Kodaikanal</h3>
+                <p>3 Days / 2 Nights</p>
+                <h3>₹9,499</h3>
+                <a href="#booking" class="btn">Book My Trip</a>
+            </div>
+
+            <div class="package">
+                <h3>Chennai</h3>
+                <p>2 Days / 1 Night</p>
+                <h3>₹5,999</h3>
+                <a href="#booking" class="btn">Book My Trip</a>
+            </div>
+
+            <div class="package">
+                <h3>Pondicherry</h3>
+                <p>2 Days / 1 Night</p>
+                <h3>₹6,999</h3>
+                <a href="#booking" class="btn">Book My Trip</a>
+            </div>
+
+            <div class="package">
+                <h3>Agra</h3>
+                <p>2 Days / 1 Night</p>
+                <h3>₹7,999</h3>
+                <a href="#booking" class="btn">Book My Trip</a>
+            </div>
+
+            <div class="package">
+                <h3>Jaipur</h3>
+                <p>3 Days / 2 Nights</p>
+                <h3>₹10,999</h3>
+                <a href="#booking" class="btn">Book My Trip</a>
+            </div>
+
+            <div class="package">
+                <h3>Goa</h3>
+                <p>4 Days / 3 Nights</p>
+                <h3>₹14,999</h3>
+                <a href="#booking" class="btn">Book My Trip</a>
+            </div>
+
+            <div class="package">
+                <h3>Kerala</h3>
+                <p>5 Days / 4 Nights</p>
+                <h3>₹18,999</h3>
+                <a href="#booking" class="btn">Book My Trip</a>
+            </div>
+
+            <div class="package">
+                <h3>Varanasi</h3>
+                <p>3 Days / 2 Nights</p>
+                <h3>₹11,999</h3>
+                <a href="#booking" class="btn">Book My Trip</a>
+            </div>
+
+            <div class="package">
+                <h3>Gulmarg</h3>
+                <p>4 Days / 3 Nights</p>
+                <h3>₹24,999</h3>
+                <a href="#booking" class="btn">Book My Trip</a>
+            </div>
+
+            <div class="package">
+                <h3>Manali</h3>
+                <p>4 Days / 3 Nights</p>
+                <h3>₹17,999</h3>
+                <a href="#booking" class="btn">Book My Trip</a>
+            </div>
+
+            <div class="package">
+                <h3>Auli</h3>
+                <p>4 Days / 3 Nights</p>
+                <h3>₹21,999</h3>
+                <a href="#booking" class="btn">Book My Trip</a>
+            </div>
+
+            <div class="package">
+                <h3>Swiss Alps</h3>
+                <p>6 Days / 5 Nights</p>
+                <h3>₹1,29,999</h3>
+                <a href="#booking" class="btn">Book My Trip</a>
+            </div>
+
+            <div class="package">
+                <h3>Lapland</h3>
+                <p>5 Days / 4 Nights</p>
+                <h3>₹1,49,999</h3>
+                <a href="#booking" class="btn">Book My Trip</a>
+            </div>
+
+            <div class="package">
+                <h3>Hokkaido</h3>
+                <p>6 Days / 5 Nights</p>
+                <h3>₹1,19,999</h3>
+                <a href="#booking" class="btn">Book My Trip</a>
+            </div>
+
+            <div class="package">
+                <h3>Paris</h3>
+                <p>5 Days / 4 Nights</p>
+                <h3>₹1,19,999</h3>
+                <a href="#booking" class="btn">Book My Trip</a>
+            </div>
+
+            <div class="package">
+                <h3>Rome</h3>
+                <p>5 Days / 4 Nights</p>
+                <h3>₹1,09,999</h3>
+                <a href="#booking" class="btn">Book My Trip</a>
+            </div>
+
+            <div class="package">
+                <h3>Bali</h3>
+                <p>5 Days / 4 Nights</p>
+                <h3>₹59,999</h3>
+                <a href="#booking" class="btn">Book My Trip</a>
+            </div>
+
+            <div class="package">
+                <h3>Tokyo</h3>
+                <p>6 Days / 5 Nights</p>
+                <h3>₹1,29,999</h3>
+                <a href="#booking" class="btn">Book My Trip</a>
+            </div>
+
+            <div class="package">
+                <h3>France</h3>
+                <p>7 Days / 6 Nights</p>
+                <h3>₹1,69,999</h3>
+                <a href="#booking" class="btn">Book My Trip</a>
+            </div>
+
+            <div class="package">
+                <h3>Italy</h3>
+                <p>7 Days / 6 Nights</p>
+                <h3>₹1,59,999</h3>
+                <a href="#booking" class="btn">Book My Trip</a>
+            </div>
+
+            <div class="package">
+                <h3>Indonesia</h3>
+                <p>7 Days / 6 Nights</p>
+                <h3>₹89,999</h3>
+                <a href="#booking" class="btn">Book My Trip</a>
+            </div>
+
+            <div class="package">
+                <h3>Japan</h3>
+                <p>8 Days / 7 Nights</p>
+                <h3>₹1,79,999</h3>
+                <a href="#booking" class="btn">Book My Trip</a>
+            </div>
+
+        </div>
+
+        <p>
+            Note: Package prices are sample prices and may change.
+            International flight tickets and visa fees are not included.
+        </p>
+
+    </section>
+
+
+    <!-- Booking Section -->
+
+    <section id="booking">
+
+        <h2>Book My Trip</h2>
+
+        <p>Enter your details to plan your next journey.</p>
+
+        <form onsubmit="bookTrip(event)">
+
+            <input type="text" placeholder="Full Name" required>
+
+            <input type="email" placeholder="Email Address" required>
+
+            <input type="tel" placeholder="Mobile Number"
+            pattern="[0-9]{10}" required>
+
+            <input type="text" placeholder="City / Country" required>
+
+            <select required>
+                <option value="">Select Destination</option>
+                <option>Ooty</option>
+                <option>Kodaikanal</option>
+                <option>Chennai</option>
+                <option>Pondicherry</option>
+                <option>Agra</option>
+                <option>Jaipur</option>
+                <option>Goa</option>
+                <option>Kerala</option>
+                <option>Varanasi</option>
+                <option>Gulmarg</option>
+                <option>Manali</option>
+                <option>Auli</option>
+                <option>Swiss Alps</option>
+                <option>Lapland</option>
+                <option>Hokkaido</option>
+                <option>Paris</option>
+                <option>Rome</option>
+                <option>Bali</option>
+                <option>Tokyo</option>
+                <option>France</option>
+                <option>Italy</option>
+                <option>Indonesia</option>
+                <option>Japan</option>
+            </select>
+
+
+
+            <p>Departure Date</p>
+            <input type="date" required>
+
+            <p>Return Date</p>
+            <input type="date" required>
+
+            <input type="number" placeholder="Number of Adults" min="1" required>
+
+            <input type="number" placeholder="Number of Children" min="0">
+
+
+            <textarea placeholder="Special Requests"></textarea>
+
+            <button type="submit">Submit Booking</button>
+
+        </form>
+
+    </section>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <h2 style="color:white;">BlueHorizon Travel & Tourism</h2>
+
+        <h2>Contact Us</h2>
+
+         <p>📍 Chennai, Tamil Nadu, India</p>
+         <p>📞 +91 98765 43210</p>
+         <p>✉️ bluehorizon@example.com</p> 
+
+        <p>Your Journey. Your Memories. Your World.</p>
+
+        <p>Thank you for choosing BlueHorizon!</p>
+
+        <a href="#home" style="color:white;">Back to Top</a>
+    </footer>
+
+    <!-- JavaScript -->
+
+    <script>
+
+        function bookTrip(event) {
+
+            event.preventDefault();
+
+            alert("Your booking request has been submitted. Our team will contact you soon to discuss transportation and other  arrangements.");
+
+            event.target.reset();
+
+        }
+
+    </script>
+
+</body>
+</html>
